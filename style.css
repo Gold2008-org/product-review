@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+.container{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    max-width: 600px;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.container h2{
+    color: gray;
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin: 20px;
+    text-transform: uppercase;
+}
+.container .title{
+    font-size: 28px;
+    margin: 0 20px;
+    color: black;
+    font-family: 'Fraunces', sans-serif;
+}
+.container .description{
+    font-size: 14px;
+    color: gray;
+    margin: 20px;
+    line-height: 1.5;
+}
+.price-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+.price-container .price{
+    font-size: 24px;
+    color: green;
+    font-weight: bold;
+}
+.price-container .original-price{
+    font-size: 14px;
+    color: gray;
+    text-decoration: line-through;
+}
+.btn{
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+.button:hover{
+    background-color: green;
+}
